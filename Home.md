@@ -3,6 +3,7 @@ Welcome to the thesis-project wiki!
 This repository stores the code for data manipulation, analysis and reporting for my thesis project -**Association of Leukotriene receptor antagonists (LTRAs) use and the risk of aortic stenosis**
 
 Abstract:
+
 *Background: Aortic stenosis(AS) is the third leading cardiovascular disease in the Western world. It affects about 2% people aged 65 or above and the number rises to 7% by the age of 80. Presently, only invasive surgical or expensive percutaneous aortic valve replacement are available as treatment for symptomatic patients. Thus, discovery of medical treatments that slow down the progression of aortic valve disease would be a significant therapeutic advance. In vitro studies have shown the involvement of leukotriene in the pathogenesis of AS via leukotriene receptors. Therefore, leukotriene receptor antagonists (LTRAs), an established non-steroid asthma treatment, are a potential therapeutic target of AS. 
 
 Objectives: The goal of this study was to determine whether use of LTRAs is independently associated with a lower incidence of aortic stenosis using population data from Quebec.
